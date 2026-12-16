@@ -1,0 +1,36 @@
+Design a high-performance heterogeneous inference engine for running a 35-billion-parameter mixture-of-experts language model on a consumer laptop equipped with an NVIDIA RTX 4070 Laptop GPU with 8 GB of VRAM, an Intel Core i9-14900HX processor, 32 GB of system RAM, and an NVMe SSD.
+
+Assume the model activates approximately three billion parameters per generated token and contains 40 transformer layers with 256 routed experts per layer. The model weights are quantized to approximately four bits per parameter.
+
+The system must support context lengths up to 131,072 tokens and should maximize single-user autoregressive decoding throughput without requiring the complete model to fit into GPU memory.
+
+Develop a comprehensive technical design covering the following topics:
+
+1. Calculate the approximate memory requirements for model weights, active parameters, KV caches, intermediate activations, and runtime buffers.
+2. Construct a roofline performance model that accounts for GPU compute throughput, GPU memory bandwidth, CPU memory bandwidth, PCIe bandwidth, and SSD throughput.
+3. Design a heterogeneous execution architecture that distributes computation between the CPU and GPU.
+4. Develop a GPU-resident expert cache with adaptive replacement policies.
+5. Compare least-recently-used, least-frequently-used, predictive, and routing-aware expert caching algorithms.
+6. Explain the use of pinned host memory, asynchronous memory transfers, CUDA streams, and overlapping computation with communication.
+7. Design a CPU worker pool optimized for a hybrid processor containing performance cores and efficiency cores.
+8. Analyze CPU affinity, thread scheduling, cache locality, memory contention, and synchronization overhead.
+9. Design an efficient quantized matrix-vector multiplication pipeline for CPU-resident experts.
+10. Explain how speculative decoding can improve throughput in a heterogeneous mixture-of-experts inference engine.
+11. Derive the expected speculative decoding speedup as a function of draft acceptance probability, speculative window size, draft latency, and verification latency.
+12. Explain how adaptive speculative window selection and draft confidence thresholds could be implemented.
+13. Design a dynamically growing, quantized KV cache supporting long-context inference.
+14. Analyze the trade-offs between KV cache capacity and GPU expert cache capacity.
+15. Develop a scheduling algorithm that coordinates expert routing, expert prefetching, speculative verification, and asynchronous expert replacement.
+16. Provide detailed C++-style and CUDA-style pseudocode for the critical execution paths.
+17. Implement a Python simulation of the expert cache and speculative decoding scheduler using synthetic routing traces.
+18. Design a complete benchmarking methodology that independently varies context length, CPU worker count, VRAM reservation, speculative window size, draft confidence, and adaptive expert swapping.
+19. Define the metrics necessary to identify computational, memory, communication, and scheduling bottlenecks.
+20. Discuss the limitations introduced by WSL2, including memory residency, page locking, virtualization overhead, and host operating system resource competition.
+21. Propose strategies for recovering gracefully from GPU out-of-memory errors, host memory exhaustion, excessive swapping, and thermal throttling.
+22. Provide a prioritized implementation roadmap and explain which optimizations are likely to offer the greatest practical benefit.
+
+Use mathematical derivations, memory-budget tables, algorithm descriptions, numerical examples, pseudocode, and executable Python simulation code.
+
+Clearly distinguish theoretical performance estimates from experimentally measured results. State all assumptions and do not invent benchmark measurements.
+
+Write this as a comprehensive systems engineering design document of approximately 5,000 words.

@@ -1,0 +1,32 @@
+{
+  "exe": "/home/ranta_unix/Strata/build-q4lite/strata",
+  "cwd": "/home/ranta_unix/Strata",
+  "model_name": "qwen4-35b-a3b-atomic",
+  "tokenizer": "/home/ranta_unix/models/qwen4/prepared/pack/tokenizer",
+  "log": "/home/ranta_unix/strata-server.log",
+  "args": [
+    "--serve",
+    "--pack", "/home/ranta_unix/models/qwen4/prepared/pack",
+    "--native", "/home/ranta_unix/models/qwen4/prepared/trunk40.gguf",
+    "--native-dense-gguf", "/home/ranta_unix/models/qwen4/prepared/trunk40.gguf",
+    "--ple-gguf", "/home/ranta_unix/models/qwen4/ple/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
+    "--ple-io", "direct",
+    "--expert-profile", "/home/ranta_unix/models/qwen4/prepared/expert-profile.bin",
+    "--expert-cache", "auto",
+    "--resident-experts",
+    "--kv", "int8",
+    "--max-context", "32768",
+    "--kv-grow",
+    "--prefill", "2048",
+    "--vram-reserve-mib", "768",
+    "--pool-workers", "7",
+    "--draft", "dflash2",
+    "--draft-model", "/home/ranta_unix/models/qwen4/prepared/dflash2-q8.pack",
+    "--mtp-draft-vocab", "/home/ranta_unix/Strata/terminal/data/draft_vocab.bin",
+    "--draft-tap", "block-input",
+    "--draft-fallback", "none",
+    "--spec", "6",
+    "--draft-conf", "0.35",
+    "--conversation-cache-mib", "0"
+  ]
+}

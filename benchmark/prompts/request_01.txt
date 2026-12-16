@@ -1,0 +1,20 @@
+Develop a rigorous mathematical treatment of the relationship between information theory, statistical mechanics, and machine learning generalization, starting from first principles.
+
+Your response must cover the following:
+
+1. Derive Shannon entropy, cross-entropy, conditional entropy, mutual information, and KL divergence. Explain their mathematical relationships and prove the non-negativity of KL divergence.
+2. Derive the maximum entropy distribution under constraints on normalization and expected energy using Lagrange multipliers.
+3. Establish the relationship between the resulting distribution and the Boltzmann distribution, partition functions, and Helmholtz free energy.
+4. Explain how maximum likelihood estimation connects to cross-entropy minimization and KL divergence.
+5. Derive the evidence lower bound (ELBO) used in variational inference, explaining every mathematical transformation.
+6. Explain the information bottleneck principle and derive its optimization objective.
+7. Introduce PAC-Bayesian generalization bounds and derive a representative bound, clearly stating its assumptions.
+8. Analyze how compression, memorization, representation learning, and generalization might be related in overparameterized neural networks.
+9. Discuss whether grokking can be interpreted as a transition between different representational regimes using statistical mechanics.
+10. Construct a mathematical toy model that could be used to investigate this hypothesis.
+11. Provide a worked numerical example involving a discrete probability distribution.
+12. Design an experimental procedure to validate the theoretical predictions using small neural networks.
+
+Use explicit equations, intermediate derivation steps, mathematical proofs, numerical examples, and critical discussion. Distinguish established mathematical results from speculative hypotheses.
+
+Write this as a comprehensive graduate-level textbook chapter of approximately 5,000 words. Do not omit intermediate mathematical steps for brevity.

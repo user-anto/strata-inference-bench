@@ -1,0 +1,35 @@
+{
+  "mode": "independent",
+  "requests": [
+    {
+      "id": "request_01",
+      "prompt_file": "prompts/request_01.txt",
+      "max_tokens": 8192,
+      "temperature": 0.0
+    },
+    {
+      "id": "request_02",
+      "prompt_file": "prompts/request_02.txt",
+      "max_tokens": 8192,
+      "temperature": 0.0
+    },
+    {
+      "id": "request_03",
+      "prompt_file": "prompts/request_03.txt",
+      "max_tokens": 8192,
+      "temperature": 0.0
+    },
+    {
+      "id": "request_04",
+      "prompt_file": "prompts/request_04.txt",
+      "max_tokens": 8192,
+      "temperature": 0.0
+    },
+    {
+      "id": "request_05",
+      "prompt_file": "prompts/request_05.txt",
+      "max_tokens": 8192,
+      "temperature": 0.0
+    }
+  ]
+}

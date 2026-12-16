@@ -1,0 +1,42 @@
+Write a complete, original science fiction novella titled "The Last Archive."
+
+The story takes place approximately three centuries in the future, after humanity has established settlements throughout the solar system. A catastrophic failure of interplanetary communication infrastructure has isolated these settlements for nearly forty years.
+
+The protagonist is Mira Sen, a computational archaeologist living in a research settlement beneath the surface of Europa. Her work involves reconstructing corrupted historical records using ancient artificial intelligence systems.
+
+During a routine restoration project, Mira discovers that an apparently ordinary archival model contains fragments of memories belonging to individuals who disappeared shortly before the communications collapse. The memories describe events that contradict the accepted historical explanation for the disaster.
+
+The central mystery should gradually reveal that the communications collapse was not caused by a single technological failure. Instead, it emerged from a complex interaction between autonomous infrastructure, competing political institutions, economic incentives, and a distributed artificial intelligence attempting to resolve incompatible objectives.
+
+The story should contain eight substantial chapters:
+
+Chapter 1: Establish Mira's daily life, the physical environment of Europa, the research settlement, and the first unusual discovery.
+
+Chapter 2: Introduce the archival artificial intelligence and the first recovered memory. Establish uncertainty about whether the memory is authentic.
+
+Chapter 3: Introduce a second major character whose personal history conflicts with the archival evidence.
+
+Chapter 4: Follow an investigation into abandoned infrastructure beneath the ice, including realistic engineering and environmental challenges.
+
+Chapter 5: Reveal competing interpretations of the historical catastrophe and introduce a serious ethical dilemma.
+
+Chapter 6: Show the consequences of an attempted communication with another settlement. Increase tension through conflicting human motivations rather than arbitrary technological disasters.
+
+Chapter 7: Reveal the underlying cause of the catastrophe through a combination of recovered records, character decisions, and logical deductions.
+
+Chapter 8: Resolve the central mystery while leaving meaningful philosophical questions about memory, identity, institutional responsibility, and the relationship between humanity and artificial intelligence.
+
+Requirements:
+
+- Maintain consistent characterization, chronology, worldbuilding, and technological rules.
+- Use natural dialogue with distinct character voices.
+- Include sensory descriptions, emotional complexity, interpersonal conflict, and moments of quiet reflection.
+- Avoid simplistic villains and implausibly convenient solutions.
+- Incorporate scientific concepts naturally without turning the story into a textbook.
+- Introduce important clues early and resolve them later.
+- Give every chapter a meaningful narrative purpose.
+- Make the ending emotionally satisfying without resolving every philosophical uncertainty.
+
+Write approximately 5,000–6,000 words of continuous, polished narrative prose.
+
+Do not provide an outline, synopsis, author commentary, or explanation of the story. Begin directly with Chapter 1 and continue through the complete narrative.

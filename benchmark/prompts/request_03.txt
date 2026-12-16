@@ -1,0 +1,36 @@
+Develop a comprehensive research proposal investigating how internal representations, factual knowledge, reasoning capabilities, and computational circuits emerge during the pretraining of transformer language models.
+
+Assume access to a 380-million-parameter decoder-only transformer pretrained from scratch, with ten checkpoints distributed throughout training. The original training dataset, tokenizer, model architecture, optimizer configuration, and training loss history are available.
+
+The central research question is whether the emergence of generalization and reasoning capabilities can be explained through the convergence of internal representations toward shared latent structures, as suggested by the Platonic Representation Hypothesis.
+
+Construct a rigorous experimental research program covering:
+
+1. The theoretical motivation and precise research questions.
+2. Falsifiable hypotheses concerning representation convergence, knowledge acquisition, and generalization.
+3. The relationship between the Platonic Representation Hypothesis, grokking, neural scaling, and mechanistic interpretability.
+4. Longitudinal representation analysis using centered kernel alignment, singular vector canonical correlation analysis, representational similarity analysis, and principal component analysis.
+5. Layer-wise and checkpoint-wise measurement of intrinsic dimensionality.
+6. The emergence of induction heads, copying circuits, and attention-based retrieval mechanisms.
+7. Activation patching, path patching, causal tracing, and causal mediation analysis.
+8. Sparse autoencoder training and feature tracking across checkpoints.
+9. Methods for aligning sparse features learned independently at different training stages.
+10. Probing experiments investigating syntactic, semantic, factual, numerical, and relational knowledge.
+11. Experiments separating memorization from genuine compositional generalization.
+12. Analysis of weight matrices, singular value spectra, effective rank, and changes in attention geometry.
+13. Measurement of phase transitions and abrupt changes in model behavior.
+14. Statistical significance testing, confidence intervals, multiple-comparison corrections, and appropriate null models.
+15. Ablation studies and negative controls.
+16. Computational requirements and practical implementation strategies for a researcher with limited GPU resources.
+17. Expected results under competing theoretical explanations.
+18. Potential confounding factors, limitations, and threats to validity.
+19. A chronological execution plan that orders experiments according to their dependencies.
+20. Criteria for determining whether the evidence supports or contradicts the central hypothesis.
+
+For each major experiment, specify its motivation, required inputs, mathematical formulation, implementation procedure, evaluation metrics, expected observations, and interpretation.
+
+Include mathematical equations and representative Python or PyTorch pseudocode where appropriate.
+
+Do not fabricate research findings or references. Clearly distinguish established methods from proposed experimental hypotheses.
+
+Write this as a detailed research proposal suitable for submission to a machine learning research laboratory, approximately 5,000 words in length.

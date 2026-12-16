@@ -1,0 +1,27 @@
+Design and implement a lightweight distributed task execution framework in Python 3.12 using only the Python standard library.
+
+The framework should support a central coordinator, multiple distributed workers, asynchronous task execution, persistent task queues, automatic retry mechanisms, dependency-aware scheduling, and recovery from worker failures.
+
+Implement the following components:
+
+1. A task representation using dataclasses, including unique identifiers, priorities, dependencies, retry policies, execution deadlines, and resource requirements.
+2. A persistent task store using SQLite with transactional updates and appropriate database indexes.
+3. A directed acyclic graph scheduler that detects circular dependencies and determines which tasks are ready for execution.
+4. An asynchronous coordinator using asyncio that manages task assignment, worker registration, heartbeats, and task completion.
+5. A worker implementation capable of executing multiple concurrent tasks with configurable concurrency limits.
+6. A communication protocol using length-prefixed JSON messages over TCP sockets.
+7. A lease-based mechanism for detecting abandoned tasks and reassigning them when workers disconnect.
+8. Exponential backoff with jitter for failed tasks.
+9. Graceful shutdown and cancellation handling.
+10. Structured logging, execution statistics, throughput monitoring, and latency measurements.
+11. A command-line interface for starting the coordinator, launching workers, submitting tasks, and inspecting execution status.
+12. Unit tests and integration tests using unittest.
+13. An example workload containing independent tasks, dependent tasks, intentionally failing tasks, and computationally expensive tasks.
+
+Provide a complete project directory structure and the full implementation of every important source file. Do not replace implementations with pseudocode, placeholders, TODO comments, or statements such as "implementation omitted for brevity."
+
+Explain the architectural decisions, concurrency guarantees, failure modes, database consistency requirements, scheduling complexity, and potential performance bottlenecks.
+
+Finally, explain how the framework could be extended to support distributed resource scheduling, GPU workloads, task migration, and fault-tolerant coordinator replication.
+
+Produce a detailed engineering document with complete executable Python code and explanations. Aim for at least 500 lines of meaningful code.

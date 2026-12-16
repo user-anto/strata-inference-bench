@@ -1,0 +1,55 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.analysis-venv/
+venv/
+src/
+
+# Machine-specific configurations and secrets
+/local/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Raw benchmark outputs; keep curated CSVs under experiments/stage1/
+/results/
+/bench-*/
+/bench_*/
+**/attempt-*/
+**/raw/
+*.log
+monitor.jsonl
+response.json
+metrics_before.json
+metrics_after.json
+metrics_final.json
+environment.json
+*.tar.gz
+*.zip
+
+# Upstream source, build artifacts and weights
+/Strata/
+/strata/
+/models/
+/build*/
+*.gguf
+*.safetensors
+*.pack
+*.bin
+*.o
+*.so
+CMakeCache.txt
+CMakeFiles/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

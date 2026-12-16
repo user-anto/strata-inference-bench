@@ -1,0 +1,335 @@
+{
+  "plan": [
+    {
+      "name": "baseline",
+      "group": "baseline",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_baseline"
+    },
+    {
+      "name": "swapping_1",
+      "group": "swapping",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": "1"
+      },
+      "repeat": 1,
+      "id": "r01_swapping_1"
+    },
+    {
+      "name": "context_65536",
+      "group": "context",
+      "params": {
+        "--max-context": "65536",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_context_65536"
+    },
+    {
+      "name": "reserve_512",
+      "group": "reserve",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "512",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_reserve_512"
+    },
+    {
+      "name": "context_16384",
+      "group": "context",
+      "params": {
+        "--max-context": "16384",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_context_16384"
+    },
+    {
+      "name": "window_8",
+      "group": "window",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "8",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_window_8"
+    },
+    {
+      "name": "confidence_0.50",
+      "group": "confidence",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.50",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_confidence_0.50"
+    },
+    {
+      "name": "reserve_1024",
+      "group": "reserve",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "1024",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_reserve_1024"
+    },
+    {
+      "name": "workers_5",
+      "group": "workers",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "5",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_workers_5"
+    },
+    {
+      "name": "confidence_0.20",
+      "group": "confidence",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.20",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_confidence_0.20"
+    },
+    {
+      "name": "confidence_0.65",
+      "group": "confidence",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.65",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_confidence_0.65"
+    },
+    {
+      "name": "swapping_0",
+      "group": "swapping",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": "0"
+      },
+      "repeat": 1,
+      "id": "r01_swapping_0"
+    },
+    {
+      "name": "workers_23",
+      "group": "workers",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "23",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_workers_23"
+    },
+    {
+      "name": "workers_15",
+      "group": "workers",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "15",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_workers_15"
+    },
+    {
+      "name": "window_4",
+      "group": "window",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "4",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_window_4"
+    },
+    {
+      "name": "reserve_256",
+      "group": "reserve",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "256",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_reserve_256"
+    },
+    {
+      "name": "window_2",
+      "group": "window",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "2",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_window_2"
+    },
+    {
+      "name": "workers_3",
+      "group": "workers",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "3",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_workers_3"
+    },
+    {
+      "name": "workers_11",
+      "group": "workers",
+      "params": {
+        "--max-context": "32768",
+        "--pool-workers": "11",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_workers_11"
+    },
+    {
+      "name": "context_131072",
+      "group": "context",
+      "params": {
+        "--max-context": "131072",
+        "--pool-workers": "7",
+        "--vram-reserve-mib": "768",
+        "--spec": "6",
+        "--draft-conf": "0.35",
+        "--adapt-async": null
+      },
+      "repeat": 1,
+      "id": "r01_context_131072"
+    }
+  ],
+  "suite": {
+    "mode": "independent",
+    "requests": [
+      {
+        "id": "request_01",
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "prompt": "Develop a rigorous mathematical treatment of the relationship between information theory, statistical mechanics, and machine learning generalization, starting from first principles.\n\nYour response must cover the following:\n\n1. Derive Shannon entropy, cross-entropy, conditional entropy, mutual information, and KL divergence. Explain their mathematical relationships and prove the non-negativity of KL divergence.\n2. Derive the maximum entropy distribution under constraints on normalization and expected energy using Lagrange multipliers.\n3. Establish the relationship between the resulting distribution and the Boltzmann distribution, partition functions, and Helmholtz free energy.\n4. Explain how maximum likelihood estimation connects to cross-entropy minimization and KL divergence.\n5. Derive the evidence lower bound (ELBO) used in variational inference, explaining every mathematical transformation.\n6. Explain the information bottleneck principle and derive its optimization objective.\n7. Introduce PAC-Bayesian generalization bounds and derive a representative bound, clearly stating its assumptions.\n8. Analyze how compression, memorization, representation learning, and generalization might be related in overparameterized neural networks.\n9. Discuss whether grokking can be interpreted as a transition between different representational regimes using statistical mechanics.\n10. Construct a mathematical toy model that could be used to investigate this hypothesis.\n11. Provide a worked numerical example involving a discrete probability distribution.\n12. Design an experimental procedure to validate the theoretical predictions using small neural networks.\n\nUse explicit equations, intermediate derivation steps, mathematical proofs, numerical examples, and critical discussion. Distinguish established mathematical results from speculative hypotheses.\n\nWrite this as a comprehensive graduate-level textbook chapter of approximately 5,000 words. Do not omit intermediate mathematical steps for brevity."
+      },
+      {
+        "id": "request_02",
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "prompt": "Design and implement a lightweight distributed task execution framework in Python 3.12 using only the Python standard library.\n\nThe framework should support a central coordinator, multiple distributed workers, asynchronous task execution, persistent task queues, automatic retry mechanisms, dependency-aware scheduling, and recovery from worker failures.\n\nImplement the following components:\n\n1. A task representation using dataclasses, including unique identifiers, priorities, dependencies, retry policies, execution deadlines, and resource requirements.\n2. A persistent task store using SQLite with transactional updates and appropriate database indexes.\n3. A directed acyclic graph scheduler that detects circular dependencies and determines which tasks are ready for execution.\n4. An asynchronous coordinator using asyncio that manages task assignment, worker registration, heartbeats, and task completion.\n5. A worker implementation capable of executing multiple concurrent tasks with configurable concurrency limits.\n6. A communication protocol using length-prefixed JSON messages over TCP sockets.\n7. A lease-based mechanism for detecting abandoned tasks and reassigning them when workers disconnect.\n8. Exponential backoff with jitter for failed tasks.\n9. Graceful shutdown and cancellation handling.\n10. Structured logging, execution statistics, throughput monitoring, and latency measurements.\n11. A command-line interface for starting the coordinator, launching workers, submitting tasks, and inspecting execution status.\n12. Unit tests and integration tests using unittest.\n13. An example workload containing independent tasks, dependent tasks, intentionally failing tasks, and computationally expensive tasks.\n\nProvide a complete project directory structure and the full implementation of every important source file. Do not replace implementations with pseudocode, placeholders, TODO comments, or statements such as \"implementation omitted for brevity.\"\n\nExplain the architectural decisions, concurrency guarantees, failure modes, database consistency requirements, scheduling complexity, and potential performance bottlenecks.\n\nFinally, explain how the framework could be extended to support distributed resource scheduling, GPU workloads, task migration, and fault-tolerant coordinator replication.\n\nProduce a detailed engineering document with complete executable Python code and explanations. Aim for at least 500 lines of meaningful code."
+      },
+      {
+        "id": "request_03",
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "prompt": "Develop a comprehensive research proposal investigating how internal representations, factual knowledge, reasoning capabilities, and computational circuits emerge during the pretraining of transformer language models.\n\nAssume access to a 380-million-parameter decoder-only transformer pretrained from scratch, with ten checkpoints distributed throughout training. The original training dataset, tokenizer, model architecture, optimizer configuration, and training loss history are available.\n\nThe central research question is whether the emergence of generalization and reasoning capabilities can be explained through the convergence of internal representations toward shared latent structures, as suggested by the Platonic Representation Hypothesis.\n\nConstruct a rigorous experimental research program covering:\n\n1. The theoretical motivation and precise research questions.\n2. Falsifiable hypotheses concerning representation convergence, knowledge acquisition, and generalization.\n3. The relationship between the Platonic Representation Hypothesis, grokking, neural scaling, and mechanistic interpretability.\n4. Longitudinal representation analysis using centered kernel alignment, singular vector canonical correlation analysis, representational similarity analysis, and principal component analysis.\n5. Layer-wise and checkpoint-wise measurement of intrinsic dimensionality.\n6. The emergence of induction heads, copying circuits, and attention-based retrieval mechanisms.\n7. Activation patching, path patching, causal tracing, and causal mediation analysis.\n8. Sparse autoencoder training and feature tracking across checkpoints.\n9. Methods for aligning sparse features learned independently at different training stages.\n10. Probing experiments investigating syntactic, semantic, factual, numerical, and relational knowledge.\n11. Experiments separating memorization from genuine compositional generalization.\n12. Analysis of weight matrices, singular value spectra, effective rank, and changes in attention geometry.\n13. Measurement of phase transitions and abrupt changes in model behavior.\n14. Statistical significance testing, confidence intervals, multiple-comparison corrections, and appropriate null models.\n15. Ablation studies and negative controls.\n16. Computational requirements and practical implementation strategies for a researcher with limited GPU resources.\n17. Expected results under competing theoretical explanations.\n18. Potential confounding factors, limitations, and threats to validity.\n19. A chronological execution plan that orders experiments according to their dependencies.\n20. Criteria for determining whether the evidence supports or contradicts the central hypothesis.\n\nFor each major experiment, specify its motivation, required inputs, mathematical formulation, implementation procedure, evaluation metrics, expected observations, and interpretation.\n\nInclude mathematical equations and representative Python or PyTorch pseudocode where appropriate.\n\nDo not fabricate research findings or references. Clearly distinguish established methods from proposed experimental hypotheses.\n\nWrite this as a detailed research proposal suitable for submission to a machine learning research laboratory, approximately 5,000 words in length."
+      },
+      {
+        "id": "request_04",
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "prompt": "Write a complete, original science fiction novella titled \"The Last Archive.\"\n\nThe story takes place approximately three centuries in the future, after humanity has established settlements throughout the solar system. A catastrophic failure of interplanetary communication infrastructure has isolated these settlements for nearly forty years.\n\nThe protagonist is Mira Sen, a computational archaeologist living in a research settlement beneath the surface of Europa. Her work involves reconstructing corrupted historical records using ancient artificial intelligence systems.\n\nDuring a routine restoration project, Mira discovers that an apparently ordinary archival model contains fragments of memories belonging to individuals who disappeared shortly before the communications collapse. The memories describe events that contradict the accepted historical explanation for the disaster.\n\nThe central mystery should gradually reveal that the communications collapse was not caused by a single technological failure. Instead, it emerged from a complex interaction between autonomous infrastructure, competing political institutions, economic incentives, and a distributed artificial intelligence attempting to resolve incompatible objectives.\n\nThe story should contain eight substantial chapters:\n\nChapter 1: Establish Mira's daily life, the physical environment of Europa, the research settlement, and the first unusual discovery.\n\nChapter 2: Introduce the archival artificial intelligence and the first recovered memory. Establish uncertainty about whether the memory is authentic.\n\nChapter 3: Introduce a second major character whose personal history conflicts with the archival evidence.\n\nChapter 4: Follow an investigation into abandoned infrastructure beneath the ice, including realistic engineering and environmental challenges.\n\nChapter 5: Reveal competing interpretations of the historical catastrophe and introduce a serious ethical dilemma.\n\nChapter 6: Show the consequences of an attempted communication with another settlement. Increase tension through conflicting human motivations rather than arbitrary technological disasters.\n\nChapter 7: Reveal the underlying cause of the catastrophe through a combination of recovered records, character decisions, and logical deductions.\n\nChapter 8: Resolve the central mystery while leaving meaningful philosophical questions about memory, identity, institutional responsibility, and the relationship between humanity and artificial intelligence.\n\nRequirements:\n\n- Maintain consistent characterization, chronology, worldbuilding, and technological rules.\n- Use natural dialogue with distinct character voices.\n- Include sensory descriptions, emotional complexity, interpersonal conflict, and moments of quiet reflection.\n- Avoid simplistic villains and implausibly convenient solutions.\n- Incorporate scientific concepts naturally without turning the story into a textbook.\n- Introduce important clues early and resolve them later.\n- Give every chapter a meaningful narrative purpose.\n- Make the ending emotionally satisfying without resolving every philosophical uncertainty.\n\nWrite approximately 5,000–6,000 words of continuous, polished narrative prose.\n\nDo not provide an outline, synopsis, author commentary, or explanation of the story. Begin directly with Chapter 1 and continue through the complete narrative."
+      },
+      {
+        "id": "request_05",
+        "max_tokens": 8192,
+        "temperature": 0.0,
+        "prompt": "Design a high-performance heterogeneous inference engine for running a 35-billion-parameter mixture-of-experts language model on a consumer laptop equipped with an NVIDIA RTX 4070 Laptop GPU with 8 GB of VRAM, an Intel Core i9-14900HX processor, 32 GB of system RAM, and an NVMe SSD.\n\nAssume the model activates approximately three billion parameters per generated token and contains 40 transformer layers with 256 routed experts per layer. The model weights are quantized to approximately four bits per parameter.\n\nThe system must support context lengths up to 131,072 tokens and should maximize single-user autoregressive decoding throughput without requiring the complete model to fit into GPU memory.\n\nDevelop a comprehensive technical design covering the following topics:\n\n1. Calculate the approximate memory requirements for model weights, active parameters, KV caches, intermediate activations, and runtime buffers.\n2. Construct a roofline performance model that accounts for GPU compute throughput, GPU memory bandwidth, CPU memory bandwidth, PCIe bandwidth, and SSD throughput.\n3. Design a heterogeneous execution architecture that distributes computation between the CPU and GPU.\n4. Develop a GPU-resident expert cache with adaptive replacement policies.\n5. Compare least-recently-used, least-frequently-used, predictive, and routing-aware expert caching algorithms.\n6. Explain the use of pinned host memory, asynchronous memory transfers, CUDA streams, and overlapping computation with communication.\n7. Design a CPU worker pool optimized for a hybrid processor containing performance cores and efficiency cores.\n8. Analyze CPU affinity, thread scheduling, cache locality, memory contention, and synchronization overhead.\n9. Design an efficient quantized matrix-vector multiplication pipeline for CPU-resident experts.\n10. Explain how speculative decoding can improve throughput in a heterogeneous mixture-of-experts inference engine.\n11. Derive the expected speculative decoding speedup as a function of draft acceptance probability, speculative window size, draft latency, and verification latency.\n12. Explain how adaptive speculative window selection and draft confidence thresholds could be implemented.\n13. Design a dynamically growing, quantized KV cache supporting long-context inference.\n14. Analyze the trade-offs between KV cache capacity and GPU expert cache capacity.\n15. Develop a scheduling algorithm that coordinates expert routing, expert prefetching, speculative verification, and asynchronous expert replacement.\n16. Provide detailed C++-style and CUDA-style pseudocode for the critical execution paths.\n17. Implement a Python simulation of the expert cache and speculative decoding scheduler using synthetic routing traces.\n18. Design a complete benchmarking methodology that independently varies context length, CPU worker count, VRAM reservation, speculative window size, draft confidence, and adaptive expert swapping.\n19. Define the metrics necessary to identify computational, memory, communication, and scheduling bottlenecks.\n20. Discuss the limitations introduced by WSL2, including memory residency, page locking, virtualization overhead, and host operating system resource competition.\n21. Propose strategies for recovering gracefully from GPU out-of-memory errors, host memory exhaustion, excessive swapping, and thermal throttling.\n22. Provide a prioritized implementation roadmap and explain which optimizations are likely to offer the greatest practical benefit.\n\nUse mathematical derivations, memory-budget tables, algorithm descriptions, numerical examples, pseudocode, and executable Python simulation code.\n\nClearly distinguish theoretical performance estimates from experimentally measured results. State all assumptions and do not invent benchmark measurements.\n\nWrite this as a comprehensive systems engineering design document of approximately 5,000 words."
+      }
+    ]
+  },
+  "base_config_hash": "086f918beb5af16e3474966c7a9dc71966c6b9562b112a258386bdce95c7fdc2",
+  "engine_hash": "41934a6a4657a1ef825c7a52ea6598a12485ce6e4d37a1d7504720e4918b8455",
+  "server_hash": "934da4aea302800d0c98361641e938f4e107bcfea56a23e6afbc3a355b3a5248",
+  "profile_hash": "2d2b771dcf90d3a9d56b0ebb4180717eade94adbf4392308dfe90782040a292c",
+  "corpus_hash": null,
+  "repeats": 1,
+  "seed": 4070,
+  "interval": 2,
+  "settle": 3,
+  "cooldown": 15,
+  "port": 8080,
+  "request_timeout": 3600,
+  "startup_timeout": 600,
+  "tuning_env": {
+    "CUDA_HOME": "/usr/local/cuda-13.0"
+  }
+}

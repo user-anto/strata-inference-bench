@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or its analysis, please cite this software repository."
+title: "Strata Inference Bench: Empirical Characterization of Heterogeneous MoE Inference on Consumer Hardware"
+type: software
+version: 0.1.0
+authors:
+  - family-names: "Roy"
+    given-names: "Antareep"
+abstract: "A reproducible exploratory study of Qwen4-35B-A3B inference with Strata and Q8 DFlash2 on an 8 GiB RTX 4070 Laptop GPU, comprising 20 configurations and five fixed workloads per configuration."
+keywords:
+  - mixture-of-experts
+  - inference benchmarking
+  - speculative decoding
+  - heterogeneous computing
+  - consumer GPUs
+repository-code: "https://github.com/user-anto/strata-inference-bench"
+url: "https://github.com/user-anto/strata-inference-bench"
+license: MIT
